@@ -1,17 +1,19 @@
 Airline Management System
 
-A desktop-based Airline Management System built with Java + Swing that allows users to book and cancel flights, and view flight schedules.
+A desktop-based Airline Management System built with Java  + Swing that allows users to book and cancel flights, and view flight schedules.
 
-Features
+ Features
 
-View available flight schedules
-Book a flight ticket
-Cancel a booked flight
-Check flight availability
-Generate boarding pass
-Tech Stack
+- View available flight schedules
+- Book a flight ticket
+- Cancel a booked flight
+- Check flight availability
+- Generate boarding pass
 
-Language:Java
-GUI:Java Swing
-Database:MySQL via JDBC
-IDE:NetBeans
+
+ Tech Stack
+
+- Language: Java 
+- GUI:Java Swing
+- Database:MySQL
+- IDE: NetBeans
